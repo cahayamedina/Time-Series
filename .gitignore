@@ -1,0 +1,22 @@
+# Abaikan semua file secara default
+*
+
+# Kecualikan (tetap sertakan di Git) file-file berikut:
+!.gitignore
+!P05_Pemulusan_eksponensial_52250053.ipynb
+!P06_Identifikasi_ARIMA_SARIMA_52250053.ipynb
+!P07_Pembangunan_Model_ARIMA_SARIMA_52250053.ipynb
+!P09_Evaluasi_Model_52250053.ipynb
+!P10_Diagnostik_Model_52250053.ipynb
+!Tugas_2_Analisis_Runtun_Waktu_52250053.ipynb
+!Laporan Tugas 2 — Analisis Runtun Waktu (52250053 - Cahaya Medina Semidang).pdf
+!tingkat-inflasi-bulan-ke-bulan-gabungan-90-kota-seluruh-indonesia.csv
+
+# Abaikan juga file P01 - P04 dan file HTML sementara secara eksplisit
+P01_*.ipynb
+P02_*.ipynb
+P03_*.ipynb
+P04_*.ipynb
+*.html
+.ipynb_checkpoints/
+__pycache__/
